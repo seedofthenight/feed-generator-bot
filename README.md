@@ -2,7 +2,7 @@
 
 A Telegram bot that turns a store's product catalog into ready-to-use e-commerce feeds — Kaspi XML, Yandex YML, Google Merchant XML, Meta Catalog CSV — without the merchant touching a spreadsheet formula or a line of XML.
 
-Built as a real SaaS product: multi-tenant (each user gets isolated stores/catalogs), subscription tiers with manual payment approval, background job queue for imports/exports, and a public landing page.
+Built as a real SaaS product: multi-tenant (each user gets isolated stores/catalogs), subscription tiers with manual payment approval, background job queue for imports/export.
 
 ## Why this exists
 
