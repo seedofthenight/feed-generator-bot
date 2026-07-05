@@ -20,7 +20,7 @@ Small online stores in the CIS region (Kazakhstan/Russia) usually have their pro
 - **Referral program** — invite users, earn temporary Pro access once the invitee actually imports products or generates a feed (not just on `/start`, to prevent abuse)
 - **Edit history** — every store/product change is logged and viewable via `/history`
 - **Backup/export** — XLSX, CSV, current feed, or full SQLite dump as a ZIP
-- **Landing page** — a simple static page in `landing/` for the product itself
+
 
 ## Tech stack
 
